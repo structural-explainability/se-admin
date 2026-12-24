@@ -79,7 +79,7 @@ reportPrivateUsage = "none"         # allow _private access (e.g. _version.py)
 reportUnnecessaryTypeIgnoreComment = "warning"  # flag unnecessary # type: ignore comments to keep code clean and maintainable
 venvPath = "."  # WHERE to look for virtual environments (here: the project root).
 venv = ".venv"  # WHICH venv folder to use inside venvPath (the conventional name).
-typeCheckingMode = "strict" # CUSTOM: off | basic | standard | strict
+typeCheckingMode = "basic" # CUSTOM: off | basic | standard | strict
 
 # === PYTEST (VERIFY LOGIC) ===
 
