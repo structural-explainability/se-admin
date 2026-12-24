@@ -1,19 +1,25 @@
 # ============================================================
 # SE_MANIFEST.toml (Repository Declaration)
-# se-manifest-schema
 # ============================================================
+# validate with:
+# uvx se-manifest-schema validate-manifest --strict
 
 schema = "se-manifest-schema"
+schema_version = "0.9.0"
 schema_url = "https://raw.githubusercontent.com/structural-explainability/se-manifest-schema/main/manifest-schema.toml"
+
+# === Framework Context ===
+
+[meta]
+framework = "Structural Explainability"
+framework_url = "https://github.com/structural-explainability"
+purpose = "Declares this repository's role in the Structural Explainability ecosystem."
 
 # === Repository Identity ===
 
-[meta]
-purpose = "Manage repository projects in the Structural Explainability ecosystem."
-
-[repo]
+[repository]
+organization = "structural-explainability"
 name = "se-admin"
-org = "structural-explainability"
 class = "admin"
 kind = "foundation"
 status = "active"
@@ -30,7 +36,7 @@ role = "administration"
 
 [depends]
 required = [
-  { repo = "se-constitution", kind = "semantic", version = "main" },
+  { repository = "se-constitution", kind = "semantic", version = "main" },
 ]
 
 optional = []
